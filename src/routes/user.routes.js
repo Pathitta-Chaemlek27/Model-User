@@ -1,8 +1,8 @@
 const express = require('express');
 const app = express.Router();
-const controller = require('../controllers/room.controller');
+const controller = require('../controllers/user.controller');
 
-app.get('/', controller.getUser);
+app.get('/', controller.getUsers);
 
 app.get('/:id', controller.getUserById);
 
